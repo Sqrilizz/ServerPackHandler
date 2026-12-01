@@ -1,6 +1,6 @@
 # ServerPackHandler
 
-A lightweight client-side Minecraft mod for Fabric and NeoForge.ю
+A lightweight client-side Minecraft mod for Fabric and NeoForge.
 
 ### Features
 - Optimizes server resource pack handling.
